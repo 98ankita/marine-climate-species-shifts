@@ -1,5 +1,8 @@
 <h1><strong>Thermal Habitat and Latitude-Dependent Occurrence of Pacific Hake Along the U.S. West Coast, 2005–2025</strong></h1>
 
+**Results report (PDF):** [Pacific_Hake_Thermal_Habitat_Results.pdf](Pacific_Hake_Thermal_Habitat_Results.pdf)  
+**Results summary (web):** [RESULTS.md](RESULTS.md)
+
 Pacific hake (Merluccius productus) are a commercially important and highly mobile species along the U.S. West Coast. This project started with a fairly simple question: as ocean conditions get warmer, are hake shifting north?
 
 The answer turned out to be less simple, which was actually more interesting.
